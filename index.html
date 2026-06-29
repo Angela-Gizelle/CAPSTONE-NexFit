@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NexFit — Download</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background: #131720;
+      color: #F1F5F9;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .card {
+      background: #242A38;
+      border: 1px solid #2E3550;
+      border-radius: 16px;
+      padding: 48px 56px;
+      text-align: center;
+      max-width: 480px;
+      width: 90%;
+      box-shadow: 0 24px 64px rgba(0,0,0,0.4);
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .logo-icon {
+      width: 48px;
+      height: 48px;
+      background: #F97316;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+    }
+
+    .logo-name {
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: #F1F5F9;
+    }
+
+    h1 {
+      font-size: 20px;
+      font-weight: 700;
+      color: #F1F5F9;
+      margin-bottom: 8px;
+    }
+
+    .sub {
+      font-size: 14px;
+      color: #94A3B8;
+      margin-bottom: 36px;
+      line-height: 1.6;
+    }
+
+    .file-info {
+      background: #1A2031;
+      border: 1px solid #2E3550;
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin-bottom: 28px;
+      text-align: left;
+    }
+
+    .file-info-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+      padding: 4px 0;
+      color: #94A3B8;
+    }
+
+    .file-info-row strong { color: #F1F5F9; }
+
+    .btn-download {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: #F97316;
+      color: #fff;
+      font-size: 15px;
+      font-weight: 600;
+      padding: 14px 32px;
+      border-radius: 10px;
+      text-decoration: none;
+      transition: background 0.15s, box-shadow 0.15s;
+      width: 100%;
+      justify-content: center;
+    }
+
+    .btn-download:hover {
+      background: #EA6C0A;
+      box-shadow: 0 0 0 4px rgba(249,115,22,0.25);
+      color: #fff;
+    }
+
+    .note {
+      margin-top: 20px;
+      font-size: 12px;
+      color: #64748B;
+      line-height: 1.6;
+    }
+
+    .contents {
+      text-align: left;
+      margin-top: 32px;
+      border-top: 1px solid #2E3550;
+      padding-top: 24px;
+    }
+
+    .contents h2 {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #64748B;
+      margin-bottom: 12px;
+    }
+
+    .file-list {
+      list-style: none;
+      padding: 0;
+    }
+
+    .file-list li {
+      font-size: 12.5px;
+      color: #94A3B8;
+      padding: 4px 0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      border-bottom: 1px solid #1E2330;
+    }
+
+    .file-list li:last-child { border-bottom: none; }
+
+    .tag {
+      font-size: 10px;
+      font-weight: 600;
+      padding: 2px 7px;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+    .tag-php   { background: rgba(139,92,246,0.2); color: #a78bfa; }
+    .tag-sql   { background: rgba(249,115,22,0.15); color: #F97316; }
+    .tag-blade { background: rgba(59,130,246,0.15); color: #60a5fa; }
+    .tag-css   { background: rgba(16,185,129,0.15); color: #34d399; }
+    .tag-txt   { background: rgba(100,116,139,0.15); color: #94a3b8; }
+  </style>
+</head>
+<body>
+  <div class="card">
+
+    <div class="logo">
+      <div class="logo-icon">&#9889;</div>
+      <span class="logo-name">NEXFIT</span>
+    </div>
+
+    <h1>Session Management Module</h1>
+    <p class="sub">
+      Laravel PHP &bull; MySQL &bull; Bootstrap 5<br>
+      NexFit Capstone — Fit Urban Fitness Studio
+    </p>
+
+    <div class="file-info">
+      <div class="file-info-row">
+        <span>Filename</span>
+        <strong>nexfit-session-module.zip</strong>
+      </div>
+      <div class="file-info-row">
+        <span>Size</span>
+        <strong>~44 KB</strong>
+      </div>
+      <div class="file-info-row">
+        <span>Files inside</span>
+        <strong>24 files</strong>
+      </div>
+      <div class="file-info-row">
+        <span>SRS Reference</span>
+        <strong>Section 4.3 — Session Management</strong>
+      </div>
+    </div>
+
+    <a href="nexfit-session-module.zip" download class="btn-download">
+      &#8595; &nbsp; Download ZIP
+    </a>
+
+    <p class="note">
+      Read <strong>SETUP_GUIDE.txt</strong> (included in the zip) for full XAMPP + VSCode installation steps.
+    </p>
+
+    <div class="contents">
+      <h2>What's Included</h2>
+      <ul class="file-list">
+        <li><span class="tag tag-sql">SQL</span> 5 Laravel migration files</li>
+        <li><span class="tag tag-php">PHP</span> Session.php model</li>
+        <li><span class="tag tag-php">PHP</span> SessionPackage.php model</li>
+        <li><span class="tag tag-php">PHP</span> SessionPackageSale.php model</li>
+        <li><span class="tag tag-php">PHP</span> MemberCreditBalance.php model</li>
+        <li><span class="tag tag-php">PHP</span> SessionCreditAdjustment.php model</li>
+        <li><span class="tag tag-php">PHP</span> SessionController.php</li>
+        <li><span class="tag tag-php">PHP</span> SessionPackageSaleController.php</li>
+        <li><span class="tag tag-php">PHP</span> session_routes.php</li>
+        <li><span class="tag tag-blade">Blade</span> layouts/app.blade.php</li>
+        <li><span class="tag tag-blade">Blade</span> layouts/sidebar.blade.php</li>
+        <li><span class="tag tag-blade">Blade</span> sessions/index.blade.php</li>
+        <li><span class="tag tag-blade">Blade</span> sessions/create.blade.php</li>
+        <li><span class="tag tag-blade">Blade</span> sessions/show.blade.php</li>
+        <li><span class="tag tag-blade">Blade</span> sessions/inventory.blade.php</li>
+        <li><span class="tag tag-blade">Blade</span> package-sales/index.blade.php</li>
+        <li><span class="tag tag-blade">Blade</span> package-sales/create.blade.php</li>
+        <li><span class="tag tag-blade">Blade</span> package-sales/show.blade.php</li>
+        <li><span class="tag tag-css">CSS</span> nexfit.css (full dark theme)</li>
+        <li><span class="tag tag-txt">TXT</span> SETUP_GUIDE.txt</li>
+      </ul>
+    </div>
+
+  </div>
+</body>
+</html>
